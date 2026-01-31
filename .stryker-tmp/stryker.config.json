@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.stryker-mutator.io/config/2.0/schema.json",
+  "packageManager": "npm",
+  "testRunner": "jest",
+  "reporters": ["html", "clear-text", "progress"],
+  "testRunnerNodeArgs": [],
+  "coverageAnalysis": "perTest",
+  "mutate": ["taxEngine.js"]
+}
